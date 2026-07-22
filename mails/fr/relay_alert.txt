@@ -1,0 +1,11 @@
+ALERTE - Recherche de point relais indisponible
+
+Le web-service relais "{provider}" a renvoye une erreur sur la boutique {shop}.
+
+Provider : {provider}
+Erreur   : {message}
+Contexte : {context}
+Date     : {date}
+
+Les clients se sont vu proposer de choisir un autre mode de livraison.
+Message automatique du module snt_carriers (alerte throttlee : max 1 / 15 min / provider).
